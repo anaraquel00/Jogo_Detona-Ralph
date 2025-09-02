@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Detona Ralph</title>
+
+  <!-- Fonte pixelada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="src/styles/reset.css">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+  <div class="container">
+    <div class="menu">
+      <h1>Detona Ralph</h1>
+
+      <div class="controls">
+        <button id="start-button" class="btn">Iniciar Jogo</button>
+        <button id="reset-button" class="btn" disabled>Reiniciar Jogo</button>
+      </div>
+
+      <div class="score-board">
+        <p>Pontuação: <span id="score">0</span></p>
+        <p>Vidas: <span id="lives">3</span></p>
+        <p>Tempo: <span id="time-left">60</span>s</p>
+      </div>
+    </div>
+
+    <div class="panel" aria-label="Tabuleiro do jogo">
+      <!-- grade 3x3 -->
+      <div class="panel-row">
+        <button class="square" id="sq-1" aria-label="quadrado 1"></button>
+        <button class="square" id="sq-2" aria-label="quadrado 2"></button>
+        <button class="square" id="sq-3" aria-label="quadrado 3"></button>
+      </div>
+      <div class="panel-row">
+        <button class="square" id="sq-4" aria-label="quadrado 4"></button>
+        <button class="square" id="sq-5" aria-label="quadrado 5"></button>
+        <button class="square" id="sq-6" aria-label="quadrado 6"></button>
+      </div>
+      <div class="panel-row">
+        <button class="square" id="sq-7" aria-label="quadrado 7"></button>
+        <button class="square" id="sq-8" aria-label="quadrado 8"></button>
+        <button class="square" id="sq-9" aria-label="quadrado 9"></button>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="src/scripts/engine.js"></script>
+</body>
+</html>
